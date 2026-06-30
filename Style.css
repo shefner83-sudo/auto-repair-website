@@ -1,0 +1,375 @@
+/* ===========================
+   Global Styles
+=========================== */
+
+html {
+    scroll-behavior: smooth;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+}
+nav {
+    background: white;
+    color: black;
+    padding: 18px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+nav h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: green;
+}
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+    color: #4CAF50;
+}
+
+.hero-content p {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    color: #ddd;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+/* ===========================
+   Headings and Text
+=========================== */
+
+h1 {
+    color: green;
+    font-size: 48px;
+    margin-top: 40px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+p {
+    font-size: 20px;
+    color: #ccc;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.book-btn,
+.review-btn,
+.map-btn {
+    display: inline-block;
+    background: green;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.book-btn:hover,
+.review-btn:hover,
+.map-btn:hover {
+    background: darkgreen;
+    transform: scale(1.05);
+}
+
+/* ===========================
+   Services
+=========================== */
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+.services {
+    padding: 80px 20px;
+    background: #111;
+}
+.icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+.services h2 {
+    font-size: 42px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.service-card {
+    background: #1d1d1d;
+    width: 100%;
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid green;
+    transition: transform 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.25);
+}
+
+.service-card h3 {
+    color: limegreen;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+
+/* ===========================
+   Booking Form
+=========================== */
+
+#booking {
+    background: #111;
+    color: white;
+    padding: 60px 20px;
+}
+
+#booking form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#booking label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#booking input,
+#booking textarea,
+#booking select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #666;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#booking textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+#booking button {
+    margin-top: 20px;
+    background: green;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#booking button:hover {
+    background: darkgreen;
+}
+
+.booking-note {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ===========================
+   Reviews
+=========================== */
+
+#reviews {
+    background: black;
+    color: white;
+    padding: 60px 20px;
+}
+
+.review-card {
+    background: white;
+    color: black;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.review-card p {
+    color: #444;
+}
+
+/* ===========================
+   Contact
+=========================== */
+
+#contact {
+    background: white;
+    color: black;
+    padding: 60px 20px;
+}
+
+#contact p {
+    color: #333;
+}
+
+#contact a {
+    color: green;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   Map
+=========================== */
+
+iframe {
+    width: 100%;
+    max-width: 1000px;
+    height: 450px;
+    border: 0;
+    margin-top: 20px;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    color: #ccc;
+    margin: 8px 0;
+}
+
+/* ===========================
+   Mobile Responsive
+=========================== */
+
+@media (max-width: 1000px) {
+
+    nav {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        margin-left: auto;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        margin-top: 20px;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 22px;
+        padding: 10px 0;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
+

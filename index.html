@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Slade's Auto Repair</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+    <h2>Slade's Auto Repair</h2>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="hamburger">
+        ☰
+    </label>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Appointment</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+    <!-- Hero -->
+    <header id="home">
+
+    <img src="images/mechanic.jpg" alt="Mechanic working on a car">
+
+    <div class="hero-content">
+
+        <h1>Reliable Auto Repair You Can Trust</h1>
+
+        <p>
+            Honest repairs, experienced technicians, and dependable service
+            to keep your vehicle running its best.
+        </p>
+
+        <a href="#booking" class="book-btn">
+            Request Appointment
+        </a>
+
+        <a href="tel:5551234567" class="book-btn">
+            Call Now
+        </a>
+
+    </div>
+
+</header>
+
+    <!-- Services -->
+<section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="icon">🛢️</div>
+            <h3>Oil Changes</h3>
+            <p>Keep your engine running smoothly with fast and affordable oil changes.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🛑</div>
+            <h3>Brake Repair</h3>
+            <p>Complete brake inspections, pad replacements, and rotor service.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">💻</div>
+            <h3>Engine Diagnostics</h3>
+            <p>We use professional diagnostic equipment to identify engine problems quickly.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🛞</div>
+            <h3>Tire Services</h3>
+            <p>Tire rotations, balancing, repairs, and replacements to keep you safe.</p>
+        </div>
+
+    </div>
+</section>
+        <!-- Booking -->
+<section id="booking">
+
+    <h2>Request an Appointment</h2>
+
+    <p class="booking-intro">
+        Fill out the form below and we’ll contact you to confirm your appointment.
+    </p>
+
+    <form action="https://formspree.io/f/mwvdqzqg" method="POST">
+
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Vehicle Make</label>
+        <input type="text" name="vehicle_make">
+
+        <label>Vehicle Model</label>
+        <input type="text" name="vehicle_model">
+
+        <label>Preferred Date</label>
+        <input type="date" name="preferred_date">
+
+        <label>Preferred Time</label>
+        <input type="time" name="preferred_time">
+
+        <label>Service Needed</label>
+        <select name="service_needed" required>
+            <option value="">Select a Service</option>
+            <option>Oil Change</option>
+            <option>Brake Service</option>
+            <option>Engine Diagnostics</option>
+            <option>Battery Replacement</option>
+            <option>Tire Rotation</option>
+            <option>Tire Replacement</option>
+            <option>Wheel Alignment</option>
+            <option>Suspension Repair</option>
+            <option>Transmission Service</option>
+            <option>Air Conditioning Repair</option>
+            <option>Check Engine Light</option>
+            <option>Scheduled Maintenance</option>
+            <option>Other</option>
+        </select>
+
+        <label>Preferred Contact Method</label>
+        <select name="contact_method">
+            <option>Phone Call</option>
+            <option>Text Message</option>
+            <option>Email</option>
+        </select>
+
+        <label>Additional Notes</label>
+        <textarea name="notes" rows="5"></textarea>
+
+        <button type="submit">Submit Request</button>
+
+        <p class="booking-note">
+            We'll contact you to confirm your requested appointment date and time.
+        </p>
+
+    </form>
+
+</section>
+
+<!-- Reviews -->
+<section id="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <p>We're proud to provide honest, dependable service to every customer.</p>
+
+    <p>Customer reviews will appear here as they become available.</p>
+
+    <a href="#" class="review-btn">
+        ⭐ Google Reviews Coming Soon
+    </a>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p><strong>Phone:</strong>
+        <a href="tel:5551234567">(555) 123-4567</a>
+    </p>
+
+    <p><strong>Email:</strong>
+        <a href="mailto:info@autorepair.com">info@autorepair.com</a>
+    </p>
+
+    <p><strong>Address:</strong><br>
+        100 Auto Lane<br>
+        Mechanic City, ST 12345
+    </p>
+
+    <h3>Business Hours</h3>
+
+    <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+    <p>Saturday: 8:00 AM - 12:00 PM</p>
+    <p>Sunday: Closed</p>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 Slade's Auto Repair. All Rights Reserved.</p>
+    <p>Phone: (555) 123-4567 | Email: info@autorepair.com</p>
+    <p>Website Designed & Maintained by Slade Hefner</p>
+</footer>
+
+</body>
+</html>
