@@ -30,11 +30,8 @@ img {
     display: none;
 }
 
-.hamburger {
-    display: none;
-    font-size: 32px;
-    cursor: pointer;
-}
+
+
 nav {
     background: white;
     color: black;
@@ -339,37 +336,32 @@ footer p {
    Mobile Responsive
 =========================== */
 
-@media (max-width: 1000px) {
+/* Desktop */
+#menu-toggle {
+    display: none;
+}
 
-    nav {
-        padding: 15px 20px;
-        flex-wrap: wrap;
-    }
+.hamburger {
+    display: none;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
 
     .hamburger {
         display: block;
         font-size: 30px;
         cursor: pointer;
-        margin-left: auto;
     }
 
     .nav-links {
         display: none;
-        width: 100%;
-        margin-top: 20px;
-
         flex-direction: column;
-        align-items: center;
-        gap: 20px;
-    }
-
-    .nav-links a {
-        font-size: 22px;
-        padding: 10px 0;
     }
 
     #menu-toggle:checked ~ .nav-links {
         display: flex;
     }
 }
+
 

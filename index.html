@@ -33,14 +33,14 @@
 
     <div class="hero-content">
 
-        <h1>Reliable Auto Repair You Can Trust</h1>
+        <h1 id="title">Reliable Auto Repair You Can Trust</h1>
 
         <p>
             Honest repairs, experienced technicians, and dependable service
             to keep your vehicle running its best.
         </p>
 
-        <a href="#booking" class="book-btn">
+        <a href="#booking" class="book-btn" id="appointmentBtn">
             Request Appointment
         </a>
 
@@ -83,6 +83,32 @@
         </div>
 
     </div>
+    <section id="estimator" class="estimator">
+<h2> Repair Cost Estimator</h2>
+<p>Select a service to get a cost estimate.</p>
+<label for="serviceEstimate">Choose a Service</label>
+
+<select id="serviceEstimate">
+    <option value="">Choose a Service</option>
+    <option value="oil-change">Oil Change</option>
+    <option value="brake-repair">Brake Repair</option>
+    <option value="engine-diagnostics">Engine Diagnostics</option>
+    <option value="battery-replacement">Battery Replacement</option>
+    <option value="tire-rotation">Tire Rotation</option>
+    <option value="tire-replacement">Tire Replacement</option>
+    <option value="wheel-alignment">Wheel Alignment</option>
+    <option value="suspension-repair">Suspension Repair</option>
+    <option value="transmission-service">Transmission Service</option>
+    <option value="air-conditioning-repair">Air Conditioning Repair</option>
+    <option value="check-engine-light">Check Engine Light</option>
+    <option value="scheduled-maintenance">Scheduled Maintenance</option>
+    <option value="other">Other</option>
+</select>
+
+<h3 id="estimateResult">$0</h3>
+
+
+</section>
 </section>
         <!-- Booking -->
 <section id="booking">
@@ -203,6 +229,6 @@
     <p>Phone: (555) 123-4567 | Email: info@autorepair.com</p>
     <p>Website Designed & Maintained by Slade Hefner</p>
 </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
