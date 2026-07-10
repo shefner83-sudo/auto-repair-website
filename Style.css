@@ -348,20 +348,47 @@ footer p {
 /* Mobile */
 @media (max-width: 768px) {
 
+    nav {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    nav h2 {
+        font-size: 20px;
+    }
+
     .hamburger {
         display: block;
         font-size: 30px;
         cursor: pointer;
+        margin-left: auto;
+        background: none;
+        border: none;
+        color: black;
     }
 
     .nav-links {
         display: none;
         flex-direction: column;
+        width: 100%;
+        flex-basis: 100%;
+        order: 3;
+        gap: 0;
+        margin-top: 15px;
+        background: white;
     }
 
-    #menu-toggle:checked ~ .nav-links {
-        display: flex;
+    .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 12px 0;
+        border-top: 1px solid #ccc;
+        text-align: center;
     }
+     
+    .nav-links.open {
+    display: flex;
 }
+    }
 
 

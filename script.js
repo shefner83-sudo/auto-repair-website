@@ -28,13 +28,22 @@ serviceEstimate.addEventListener("change", function () {
     const vehicleModel = document.getElementById("vehicleModel").value;
 
     let estimate = 0;
+    let repairTime = "";
+    let recommendation ="";
+    let repairLevel = "";
 
     switch (selectedService) {
         case "oil-change":
             estimate = 60;
+            repairTime = "30-45 minutes";
+            recommendation = "Recommended about every 5,000 miles, depending on the vehicle and oil type";
+            repairLevel ="🟢 Budget Service";
             break;
         case "brake-repair":
             estimate = 150;
+            repairTime ="1.5-2 hours";
+            recommendation =" Brake inspection are recommended every 10,000-15,000 miles or if you notice squeaking, grinding, or reduced stopping"
+            repairLevel ="🟡 Standard Repair";
             break;
         case "engine-diagnostics":
             estimate = 100;
@@ -74,18 +83,34 @@ serviceEstimate.addEventListener("change", function () {
             return;
     }
 
-    estimateResult.innerHTML = `
+ estimateResult.innerHTML = `
+    <h3>Estimate Results</h3>
+
     <strong>Estimated Cost:</strong> $${estimate.toFixed(2)}<br><br>
 
+    <strong>Estimated Repair Time:</strong><br>
+    <strong> Reapir Level: </strong><br>
+    ${repairTime}<br><br>
+
+    <strong>Recommendation:</strong><br>
+    ${recommendation}<br><br>
+
     <strong>Vehicle:</strong><br>
-    ${vehicleYear || "Year"} ${vehicleMake || "Make"} ${vehicleModel || "Model"}<br>
+    ${vehicleYear || "Year"} ${vehicleMake || "Make"} ${vehicleModel || "Model"}<br><br>
 
     <strong>Mileage:</strong><br>
-${vehicleMileage ? Number(vehicleMileage).toLocaleString() : "Not entered"} miles<br><br>
+    ${vehicleMileage ? Number(vehicleMileage).toLocaleString() : "Not entered"} miles<br><br>
 
     <small>
-        *Starting price only. Final cost may vary depending on your vehicle and any additional parts or labor required.*
+        *Starting price only. Final cost may vary depending on your vehicle and
+        any additional parts or labor required.*
     </small>
+    const hamburgerBtn = document.getElementById("hamburgerBtn");
+    const navLinks = document.querySelector(".nav-links");
+
+    hamburgerBtn.addEventListener("click", function () {
+    navLinks.classList.toggle("open");
+});
 `;
 });
 };
